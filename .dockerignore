@@ -1,0 +1,7 @@
+﻿bin/
+obj/
+.vs/
+.git/
+Properties/launchSettings.json
+*.user
+.env

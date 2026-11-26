@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "ProductManagement": {
+      "commandName": "Project",
+      "environmentVariables": {
+        "MYSQL_CONNECTION_STRING": "Server=localhost;Port=3306;Database=product_db;User ID=product_user;Password=MotDePasseExemple123!;"
+      }
+    }
+  }
+}
